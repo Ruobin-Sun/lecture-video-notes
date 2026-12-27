@@ -1,0 +1,4 @@
+interface:
+  display_name: "Lecture 视频同步笔记"
+  short_description: "按大学课程视频顺序编写中文笔记，核对时间戳、板书、例题与代码"
+  default_prompt: "请用 $lecture-video-notes 按原始视频顺序为这一讲编写中文同步笔记，列出证据及待核验项。"
